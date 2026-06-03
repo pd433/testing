@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Category Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="active">
+    <h1>Multi-Category Quiz Challenge</h1>
+
+    <div class="card-container">
+        <div class="card coding-card" onclick="showLevel('level1')">
+            <h2>💻 Level 1</h2>
+            <p>Coding Features</p>
+        </div>
+
+        <div class="card cinema-card" onclick="showLevel('level2')">
+            <h2>🎬 Level 2</h2>
+            <p>Cinematic Features</p>
+        </div>
+    </div>
+</section>
+
+<!-- LEVEL 1 -->
+<section id="level1" class="hidden">
+    <h1>💻 Coding Features</h1>
+
+    <div class="question">
+        <h3>1. Who is the inventor of the computer?</h3>
+        <label><input type="radio" name="q1" value="A"> Charles Babbage</label>
+        <label><input type="radio" name="q1" value="B"> Alan Turing</label>
+        <label><input type="radio" name="q1" value="C"> Nikola Tesla</label>
+        <label><input type="radio" name="q1" value="D"> Thomas Edison</label>
+    </div>
+
+    <div class="question">
+        <h3>2. What is the basic need of studying computer science?</h3>
+        <label><input type="radio" name="q2" value="A"> To learn typing fast</label>
+        <label><input type="radio" name="q2" value="B"> Problem-solving skills</label>
+        <label><input type="radio" name="q2" value="C"> Play games</label>
+        <label><input type="radio" name="q2" value="D"> Repair hardware</label>
+    </div>
+
+    <!-- Add Q3-Q8 similarly -->
+
+    <button onclick="submitCodingQuiz()">Submit Quiz</button>
+    <button onclick="goHome()">Back to Dashboard</button>
+
+    <h2 id="codingScore"></h2>
+</section>
+
+<!-- LEVEL 2 -->
+<section id="level2" class="hidden cinema-theme">
+    <h1>🎬 Cinematic Features</h1>
+
+    <div class="question">
+        <h3>1. Identify the movie from this rhythm snippet</h3>
+
+        <audio controls>
+            <source src="audio-placeholder.mp3" type="audio/mpeg">
+        </audio>
+        <label><input type="radio" name="c1" value="A"> Ayan</label>
+        <label><input type="radio" name="c1" value="B"> Anjaan</label>
+        <label><input type="radio" name="c1" value="C"> Kandukondain Kandukondain</label>
+        <label><input type="radio" name="c1" value="D"> Yaaradi Nee Mohini</label>
+    </div>
+
+    <div class="question">
+        <h3>2. Identify this Actor</h3>
+<img src="https://via.placeholder.com/300x200">
+             alt="Actor Placeholder">
+
+        <label><input type="radio" name="c2" value="A"> Suriya</label>
+        <label><input type="radio" name="c2" value="B"> Ajith</label>
+        <label><input type="radio" name="c2" value="C"> Vijay</label>
+        <label><input type="radio" name="c2" value="D"> Sivakarthikeyan</label>
+    </div>
+
+    <!-- Add Q3 and Q4 similarly -->
+  <div class="question">
+    <h3>3. What is the main purpose of web development and why are we using it?</h3>
+
+    <label><input type="radio" name="q3" value="A"> To create offline documents</label>
+
+    <label><input type="radio" name="q3" value="B"> To build websites/applications and share information globally via the internet</label>
+
+    <label><input type="radio" name="q3" value="C"> To design video editing software</label>
+
+    <label><input type="radio" name="q3" value="D"> To calculate complex mathematical problems</label>
+</div>
+  <div class="question">
+    <h3>4. Which language is used for coloring or changing the font styles of a webpage?</h3>
+
+    <label><input type="radio" name="q4" value="A"> HTML</label>
+
+    <label><input type="radio" name="q4" value="B"> CSS</label>
+
+    <label><input type="radio" name="q4" value="C"> Python</label>
+
+    <label><input type="radio" name="q4" value="D"> SQL</label>
+</div>
+
+    <button onclick="submitCinemaQuiz()">Submit Quiz</button>
+    <button onclick="goHome()">Back to Dashboard</button>
+
+    <h2 id="cinemaScore"></h2>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
